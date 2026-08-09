@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Keith Digital Clock</title>
+
+    <!-- Google Fonts -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="stars"></div>
+
+    <!-- MAIN CLOCK -->
+    <main class="container">
+
+        <section class="clock-box">
+
+            <!-- HUD CORNERS -->
+            <span class="corner tl"></span>
+            <span class="corner tr"></span>
+            <span class="corner bl"></span>
+            <span class="corner br"></span>
+
+            <!-- SCANLINES -->
+            <div class="scanlines"></div>
+
+            <!-- ORBIT -->
+            <div class="orbit"></div>
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div class="logo">
+
+                    <span class="logo-dot"></span>
+
+                    NEON // SYSTEM CLOCK
+
+                </div>
+
+                <div class="status">
+
+                    CORE STATUS
+
+                    <span class="online">
+                        ● ONLINE
+                    </span>
+
+                </div>
+
+            </header>
+
+
+            <!-- CLOCK -->
+            <section class="clock">
+
+                <div class="subtitle">
+                    ✦ &nbsp; TEMPORAL INTERFACE &nbsp; ✦
+                </div>
+
+
+                <!-- DIGITAL TIME -->
+                <div
+                    class="time"
+                    id="time"
+                >
+                    00:00:00
+                </div>
+
+
+                <!-- DATE -->
+                <div
+                    class="date"
+                    id="date"
+                >
+                    MEMUAT DATA...
+                </div>
+
+
+                <!-- INFORMATION CHIPS -->
+                <div class="chips">
+
+                    <div class="chip green">
+
+                        <span class="chip-dot"></span>
+
+                        SYSTEM ONLINE
+
+                    </div>
+
+
+                    <div
+                        class="chip"
+                        id="timezone"
+                    >
+                        UTC+00:00
+                    </div>
+
+
+                    <div
+                        class="chip pink"
+                        id="day"
+                    >
+                        DAY 000
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM INFORMATION -->
+            <footer class="bottom">
+
+                <div>
+
+                    REAL-TIME SYNCHRONIZATION
+
+                    <br>
+
+                    <span class="online">
+                        ● ACTIVE
+                    </span>
+
+                </div>
+
+
+                <!-- EQUALIZER -->
+                <div class="equalizer">
+
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+
+                </div>
+
+
+                <!-- LOCATION -->
+                <div class="right">
+
+                    LOKASI
+
+                    <br>
+
+                    <span id="location">
+                        BINJAI
+                    </span>
+
+                </div>
+
+            </footer>
+
+
+            <!-- MADE BY -->
+            <div class="made-by">
+
+                MADE BY
+                <span>KEITH ALVINO HUANG</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="function.js"></script>
+
+</body>
+
+</html>
